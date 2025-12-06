@@ -1,0 +1,7 @@
+INSERT INTO USERS (USERID, NAME, EMAIL, PASSWORD, ROLE, GENDER, PHONE, CITY, COUNTRY) VALUES ('U2100613172', 'Jenifer', 'jenifer@gmail.com', 'Jenifer@123', 'User', 'Female', '9754321856', 'Paris', 'France');
+INSERT INTO USERS (USERID, NAME, EMAIL, PASSWORD, ROLE, GENDER, PHONE, CITY, COUNTRY) VALUES ('U1825450543', 'Bella', 'Bella@gmail.com', 'Bella@123', 'User', 'Female', '8745936172', 'Italy', 'Europe');
+INSERT INTO USERS (USERID, NAME, EMAIL, PASSWORD, ROLE, GENDER, PHONE, CITY, COUNTRY) VALUES ('U2100613174', 'Jacob', 'jacob@gmail.com', 'Jacob@123', 'User', 'Male', '8578394810', 'Rome', 'Italy');
+INSERT INTO USERS (USERID, NAME, EMAIL, PASSWORD, ROLE, GENDER, PHONE, CITY, COUNTRY) VALUES ('U2100613175', 'Olivia', 'olivia@gmail.com', 'Olivia@123', 'User', 'Female', '7754321856', 'Serbia', 'Balkans');
+INSERT INTO USERS (USERID, NAME, EMAIL, PASSWORD, ROLE, GENDER, PHONE, CITY, COUNTRY) VALUES ('U1825450546', 'Luna', 'luna@gmail.com', 'Luna@123', 'User', 'Female', '9745936172', 'New York', 'US');
+INSERT INTO USERS (USERID, NAME, EMAIL, PASSWORD, ROLE, GENDER, PHONE, CITY, COUNTRY) VALUES ('U1825450549', 'Sophia', 'sophia@gmail.com', 'Sophia@123', 'User', 'Female', '8539281580', 'Madrid', 'Spain');
+INSERT INTO USERS (USERID, NAME, EMAIL, PASSWORD, ROLE, GENDER, PHONE, CITY, COUNTRY) VALUES ('U1925450526', 'Annie', 'annie@gmail.com', 'Annie@123', 'Admin', 'Female', '9470321848', 'Chennai', 'India');
